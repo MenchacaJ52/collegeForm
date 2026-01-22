@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Info Form</title>
+    </head>
+    <body>
+        <h1>College Information</h1>
+        <form action="https://test.com/submit" method="post" enctype="text/plain">
+            <label for = FName>First Name:</label><br>
+            <input type="text" id="FName" name="FName" required><br>
+            <label for = LName>Last Name:</label><br>
+            <input type="text" id="LName" name="LName" required><br>
+            <label for = Password>Password:</label><br>
+            <input type="password" id="Password" name="Password" required><br>
+            <label for = age>Age:</label><br>
+            <select id="age" name="age" required>
+                <option value="" disabled selected>Select your age</option>
+                <option value="18-22">18-22</option>
+                <option value="23-27">23-27</option>
+                <option value="28-32">28-32</option>
+                <option value="33+">33+</option>
+            </select><br>
+            <label for = Address>Address:</label><br>
+            <textarea id="Address" name="Address" rows="4" cols="50" required></textarea><br>
+            <label for = Program>Program of Study:</label><br>
+            <input type="text" id="Program" name="Program" required><br>
+            <label for = Grad>Gradschool?</label>
+            <input type="checkbox" id="Grad" name="Grad"><br>
+            <label for="School">Which School?</label><br>
+            <input type="radio" id="JBU" name="School" value="JBU" required>
+            <label for="JBU">John Brown University</label><br>
+            <input type="radio" id="Stanford" name="School" value="Stanford">
+            <label for="Stanford">Stanford University</label><br>
+            <input type="radio" id="MIT" name="School" value="MIT">
+            <label for="MIT">Massachusetts Institute of Technology</label><br>
+            <input type="radio" id="Harvard" name="School" value="Harvard">
+            <label for="Harvard">Harvard University</label><br>
+            <input type="radio" id="Other" name="School" value="Other">
+            <label for="Other">Other</label><br>
+            <label for = Major>Major:</label><br>
+            <select size ="4" id="Major" name="Major" required>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Business">Business</option>
+                <option value="Biology">Biology</option>
+                <option value="Engineering">Engineering</option>
+                <option value="Art">Art</option>
+                <option value="Education">Education</option>
+                <option value="Other">Other</option>
+            </select><br><br>
+            <input type="submit" value="Submit">
+
+        </form>
